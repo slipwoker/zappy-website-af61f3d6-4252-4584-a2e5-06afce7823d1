@@ -1,0 +1,53 @@
+# PrimeWeb — Generative Engine Optimization Map
+
+> A web design and development business.
+
+---
+
+## Pages
+
+### Home
+https://primeweb-af61f3d6.zappy5.app
+
+### Services
+https://primeweb-af61f3d6.zappy5.app/services
+
+### Work
+https://primeweb-af61f3d6.zappy5.app/work
+
+### Contact
+https://primeweb-af61f3d6.zappy5.app/contact
+
+## Legal & Policy
+
+### Privacy Policy
+https://primeweb-af61f3d6.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://primeweb-af61f3d6.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://primeweb-af61f3d6.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About PrimeWeb
+PrimeWeb is a business in the web design and development industry.
+
+## Target Audience
+businesses seeking growth-focused websites
+
+## Industry
+web design and development
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://primeweb-af61f3d6.zappy5.app/sitemap.xml
+- **Robots.txt**: https://primeweb-af61f3d6.zappy5.app/robots.txt
